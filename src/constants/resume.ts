@@ -46,7 +46,7 @@ export const resume: Resume = {
 				name: "experience",
 				items: ["google", "atip", "techviz", "encora", "raccoon", "partenero", "liven"],
 				dates: [
-				{ start: new Date("2024/12/09"), end: "now" },
+				{ start: new Date("2024/12/09"), end: new Date("2026/05/11") },
 					{ start: new Date("2024/03/01"), end: new Date("2024/11/30") },
 					{ start: new Date("2023/07/01"), end: new Date("2024/02/01") },
 					{ start: new Date("2022/02/01"), end: new Date("2022/11/01") },
