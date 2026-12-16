@@ -3,7 +3,7 @@
         "now": "Atualmente"
     },
     "download": {
-        "cta": "Baixe o pdf!",
+        "cta": "Baixe o PDF!",
         "title": "Currículo {{fullName}}"
     },
     "header": {
@@ -14,40 +14,40 @@
         "education": {
             "items": {
                 "grad": {
-                    "text": "Bacharelado em Ciências de Computação, ICMC USP"
+                    "text": "Bacharelado em Ciências de Computação, ICMC-USP"
                 }
             },
             "title": "Educação"
         },
         "experience": {
             "items": {
-"google": {
+                "google": {
                     "subitem": "Utilizando Kotlin, C++ e outras linguagens de programação",
-                    "text": "Engenheira de software no Google"
+                    "text": "Engenheira de Software no Google"
                 },
                 "atip": {
-                    "subitem": "Utilizando React, Next.js, StyledComponents e TypeScript nos projetos, trabalhando com o time mexicano da Pepsico.",
-                    "text": "Desenvolvedora Front-end na Atip (Parceira Pepsico)."
+                    "subitem": "Utilizando React, Next.js, Styled Components e TypeScript nos projetos, trabalhando com o time mexicano da PepsiCo.",
+                    "text": "Desenvolvedora Front-end na Atip (Parceira PepsiCo)"
                 },
                 "encora": {
                     "subitem": "Utilizando React, Vue.js e Laravel nos projetos",
-                    "text": "Desenvolvedora Front-end na Encora Brasil."
+                    "text": "Desenvolvedora Front-end na Encora Brasil"
                 },
                 "liven": {
                     "subitem": "Utilizando React e React Native nos projetos",
-                    "text": "Estagiária Front-end Mobile na Liven."
+                    "text": "Estagiária Front-end Mobile na Liven"
                 },
                 "partenero": {
                     "subitem": "Utilizando Firebase e Ember",
-                    "text": "Estagiária Full-stack na Partenero."
+                    "text": "Estagiária Full-stack na Partenero"
                 },
                 "raccoon": {
-                    "subitem": "Utilizando React, WordPress, AMP, Next.js, PHP, HTML, Javascript e SCSS nos projetos. Atuando também como líder da guilda de desenvolvedores: guiando reuniões de troca de conhecimento e o treinamento de novos estagiários",
-                    "text": "Desenvolvedora Front-end na Raccoon.Monks."
+                    "subitem": "Utilizando React, WordPress, AMP, Next.js, Styled Components, PHP, HTML, JavaScript e SCSS nos projetos. Atuando também como líder da guilda de desenvolvedores: guiando reuniões de troca de conhecimento e o treinamento de novos estagiários.",
+                    "text": "Desenvolvedora Front-end na Raccoon.Monks"
                 },
                 "techviz": {
-                    "subitem": "Utilizando React, Next.js, Svelte, StyledComponents e TypeScript nos projetos.",
-                    "text": "Tech Lead na TechViz."
+                    "subitem": "Utilizando React, Next.js, Svelte, Styled Components e TypeScript nos projetos",
+                    "text": "Tech Lead na TechViz"
                 }
             },
             "title": "Experiência Profissional"
@@ -72,13 +72,13 @@
                     "text": "Monitora no curso de Informática para Idosos do PET Computação por dois semestres"
                 },
                 "principia": {
-                    "text": "Monitora voluntária para ensino de robótica em colégios públicos pelo \"Principia - Robôs na Escola\" por um semestre"
+                    "text": "Monitora voluntária no ensino de robótica em colégios públicos pelo \"Principia: Robôs na Escola\" por um semestre"
                 },
                 "shehacks": {
-                    "text": "Participante da equipe ganhadora (entre 20 equipes) do Shehacks, hackathon realizada na sede do Facebook"
+                    "text": "Participante da equipe ganhadora (entre 20 equipes) do SheHacks, hackathon realizado na sede do Facebook"
                 },
                 "vemPraUSP": {
-                    "text": "Monitora no programa “Vem Pra USP” de ensino online de programação para alunos do ensino médio de colégios públicos"
+                    "text": "Monitora no programa \"Vem Pra USP\" de ensino online de programação para alunos do ensino médio de colégios públicos"
                 }
             },
             "title": "Projetos e Atividades"
@@ -86,7 +86,7 @@
         "technologies": {
             "items": {
                 "basics": {
-                    "text": "Linux e GIT"
+                    "text": "Linux e Git"
                 },
                 "javascript": {
                     "text": "React, Styled Components e Next.js"
@@ -98,7 +98,7 @@
                     "text": "WordPress, PHP e Laravel"
                 },
                 "webbasics": {
-                    "text": "Javascript, HTML e CSS"
+                    "text": "JavaScript, HTML e CSS"
                 }
             },
             "title": "Tecnologias"

@@ -3,18 +3,18 @@
         "now": "Now"
     },
     "download": {
-        "cta": "Download pdf!",
+        "cta": "Download PDF!",
         "title": "{{fullName}} Resume"
     },
     "header": {
         "name": "Amira Gayatri El Assad Hempel",
-        "subheading": "Front-end web developer"
+        "subheading": "Front-end Web Developer"
     },
     "sections": {
         "education": {
             "items": {
                 "grad": {
-                    "text": "B.Sc. Computer Science at Universidade de São Paulo, São Carlos - SP, Brazil"
+                    "text": "B.Sc. in Computer Science at Universidade de São Paulo, São Carlos, SP, Brazil"
                 }
             },
             "title": "Education"
@@ -26,28 +26,28 @@
                     "text": "Software Engineer at Google"
                 },
                 "atip": {
-                    "subitem": "Using React, Next.js, StyledComponents and TypeScript in projects, working with the mexican Pepsico team.",
-                    "text": "Front-end developer at Atip (Pepsico Partner)."
+                    "subitem": "Using React, Next.js, Styled Components and TypeScript in projects, working with the Mexican PepsiCo team.",
+                    "text": "Front-end Developer at Atip (PepsiCo Partner)"
                 },
                 "encora": {
                     "subitem": "Using React, Vue.js and Laravel in projects",
-                    "text": "Front-end developer at Encora Brazil."
+                    "text": "Front-end Developer at Encora Brazil"
                 },
                 "liven": {
                     "subitem": "Using React and React Native in projects",
-                    "text": "Front-end Mobile Intern at Liven."
+                    "text": "Front-end Mobile Intern at Liven"
                 },
                 "partenero": {
                     "subitem": "Using Firebase and Ember",
-                    "text": "Full-stack intern at Partenero."
+                    "text": "Full-stack Intern at Partenero"
                 },
                 "raccoon": {
-                    "subitem": "Using React, WordPress, AMP, Next.js, StyledComponets, PHP, HTML, Javascript and SCSS in projects. Also acting as leader of the developers guild, leading knowledge exchange meetings and training interns.",
-                    "text": "Front-end Developer at Raccoon.Monks."
+                    "subitem": "Using React, WordPress, AMP, Next.js, Styled Components, PHP, HTML, JavaScript and SCSS in projects. Also acted as leader of the developers guild, leading knowledge-exchange meetings and training interns.",
+                    "text": "Front-end Developer at Raccoon.Monks"
                 },
                 "techviz": {
-                    "subitem": "Using React, Next.js, Svelte, StyledComponents and TypeScript in projects.",
-                    "text": "Tech Lead at TechViz."
+                    "subitem": "Using React, Next.js, Svelte, Styled Components and TypeScript in projects",
+                    "text": "Tech Lead at TechViz"
                 }
             },
             "title": "Professional Experience"
@@ -69,16 +69,16 @@
                     "text": "W3Cx Web Accessibility Course"
                 },
                 "pet": {
-                    "text": "Monitor in the Computer Science course for the Elderly at PET Computação for two semesters"
+                    "text": "Teaching assistant in the Computer Science course for the Elderly at PET Computação for two semesters"
                 },
                 "principia": {
-                    "text": "Volunteer monitor for robotics teaching in public schools through \"Principia - Robots at School\" for one semester"
+                    "text": "Volunteer robotics instructor in public schools through \"Principia: Robots at School\" for one semester"
                 },
                 "shehacks": {
-                    "text": "Participant of the winning team (among 20 teams) of Shehacks, hackathon held at Facebook headquarters"
+                    "text": "Member of the winning team (out of 20 teams) at SheHacks, a hackathon held at Facebook headquarters"
                 },
                 "vemPraUSP": {
-                    "text": "Monitors the “Vem Pra USP” online programming teaching program for high school students from public schools"
+                    "text": "Teaching assistant for the \"Vem Pra USP\" online programming program for public high school students"
                 }
             },
             "title": "Projects and Activities"
@@ -86,7 +86,7 @@
         "technologies": {
             "items": {
                 "basics": {
-                    "text": "Linux and GIT"
+                    "text": "Linux and Git"
                 },
                 "javascript": {
                     "text": "React, Styled Components and Next.js"
@@ -98,13 +98,13 @@
                     "text": "WordPress, PHP and Laravel"
                 },
                 "webbasics": {
-                    "text": "Javascript, HTML and CSS"
+                    "text": "JavaScript, HTML and CSS"
                 }
             },
             "title": "Technologies"
         }
     },
     "summary": {
-        "text": "Graduated in Computer Science, has five years of experience in web development, mainly as a Front-end Developer. Extensive experience with React and WordPress, among other programming languages and frameworks. Also interested in web accessibility."
+        "text": "Computer Science graduate with five years of experience in web development, mainly as a Front-end Developer. Extensive experience with React and WordPress, among other programming languages and frameworks. Strong interest in web accessibility."
     }
 }
